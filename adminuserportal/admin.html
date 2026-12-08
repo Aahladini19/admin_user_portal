@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Admin Portal</h2>
+        <a href="admin.html" class="active">Dashboard</a>
+        <a href="#users">Manage Users</a>
+        <a href="user.html">User Portal</a>
+    </div>
+
+    <div class="main-content">
+
+        <header>
+            <h1>Admin Dashboard</h1>
+            <p>Welcome, Administrator!</p>
+            <button onclick="logout()">Logout</button>
+        </header>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <h2 id="totalUsers">0</h2>
+            </div>
+        </div>
+
+        <section id="users" class="user-section">
+            <h2>Manage Users</h2>
+
+            <form id="userForm">
+                <input type="text" id="name"
+                    placeholder="Enter Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Enter Email" required>
+
+                <input type="text" id="role"
+                    placeholder="Enter Role" required>
+
+                <button type="submit" id="submitBtn">
+                    Add User
+                </button>
+
+                <button type="button" id="cancelBtn"
+                    class="cancel-btn" hidden>
+                    Cancel Edit
+                </button>
+            </form>
+
+            <h2>Users List</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="userTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

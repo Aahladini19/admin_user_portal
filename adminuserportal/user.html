@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Portal</title>
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <h2>User Portal</h2>
+        <a href="admin.html">Admin Portal</a>
+        <button onclick="logout()">Logout</button>
+        
+    </nav>
+
+    <main class="container">
+
+        <header class="welcome">
+            <h1>Welcome to User Dashboard</h1>
+            <p>View the latest user information.</p>
+        </header>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Users</h3>
+                <h1 id="totalUsers">0</h1>
+            </div>
+        </section>
+
+        <section class="users-section">
+
+            <div class="section-header">
+                <h2>Users Information</h2>
+                <button id="refreshBtn">Refresh Data</button>
+            </div>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by name or email..."
+            >
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="userTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="user.js"></script>
+</body>
+</html>
